@@ -11,9 +11,12 @@ Open `index.html` in a browser, or use the VS Code Live Server extension for a l
 - `index.html` — portfolio content and destination map
 - `style.css` — layout, visual design, and responsive styles
 - `script.js` — mobile navigation, active destination, and exploration progress
+- `games.html`, `games.css`, and `games.js` — the separate keyboard/touch space exploration game
 - `assets/images/` — profile and project photographs
 
 Selecting each planet records it as discovered and awards 100 XP. Sound effects are off until enabled. The Hour of Code photos include a child; get parent/guardian permission before publishing them publicly, or remove those images.
+
+The Games page is a separate 2D exploration experience. Focus the game field and use WASD/arrow keys, or use the on-screen directional pad on touch devices. Explore nearby planets to open their portfolio panels.
 
 ## Publish with GitHub Pages
 

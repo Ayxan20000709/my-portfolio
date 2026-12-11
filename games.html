@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b29">
+  <meta name="description" content="Pilot a small spaceship through Aykhan Bayramov's portfolio universe.">
+  <title>Games — Aykhan Bayramov</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="games.css">
+  <script src="script.js" defer></script>
+  <script src="games.js" defer></script>
+</head>
+<body class="game-page">
+  <a class="skip-link" href="#game-main">Skip to game</a>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Aykhan Bayramov, main portfolio">
+        <span class="wordmark-mark" aria-hidden="true">A</span>
+        <span>AYKHAN <span class="wordmark-light">BAYRAMOV</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+        <a href="index.html#about">Earth</a>
+        <a href="index.html#education">EduNova</a>
+        <a href="index.html#skills">Skillora</a>
+        <a href="index.html#projects">Roboterra</a>
+        <a href="index.html#future">FutureX</a>
+        <a href="games.html" aria-current="page">Games</a>
+      </nav>
+      <a class="header-github" href="https://github.com/Ayxan20000709/Ayxan20000709.github.io" target="_blank" rel="noreferrer" aria-label="Visit Aykhan's GitHub repository">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.75-1.32-3.75-1.32-.5-1.28-1.24-1.62-1.24-1.62-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.7 2.62 1.21 3.26.93.1-.72.39-1.21.7-1.49-2.48-.28-5.08-1.24-5.08-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.06 1.15a10.64 10.64 0 0 1 5.57 0c2.13-1.45 3.06-1.15 3.06-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.6 5.23-5.09 5.5.4.35.76 1.02.76 2.06v3.05c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+        <span>GITHUB</span>
+      </a>
+    </header>
+
+    <main id="game-main">
+      <section class="game-heading" aria-labelledby="game-title">
+        <div>
+          <p class="eyebrow"><span class="signal-dot"></span> SIDE QUEST / 01</p>
+          <h1 id="game-title">Pilot through<br><span>my universe.</span></h1>
+          <p class="game-intro">Take the controls and visit five worlds. Each one opens a different part of my portfolio.</p>
+        </div>
+        <div class="game-mission" aria-live="polite">
+          <div class="game-mission-label"><span>WORLDS EXPLORED</span><strong><span id="explored-count">0</span> / 5</strong></div>
+          <div class="game-progress" role="progressbar" aria-label="Worlds explored" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0"><span id="game-progress-fill"></span></div>
+          <span class="game-mission-hint">Explore a planet to log it in your mission record.</span>
+        </div>
+      </section>
+
+      <section class="game-console" aria-label="Space exploration game">
+        <div class="game-toolbar">
+          <p><span class="toolbar-dot"></span> SYSTEM ONLINE <span class="toolbar-separator">/</span> SECTOR 01</p>
+          <a class="button button-outline game-back-link" href="index.html"><span aria-hidden="true">↶</span> Back to portfolio</a>
+        </div>
+        <div class="game-viewport" id="game-viewport" tabindex="0" aria-label="Game field. Click here, then use the arrow keys or WASD to fly.">
+          <div class="universe-map" id="universe-map">
+            <div class="system-orbit orbit-outer" aria-hidden="true"></div>
+            <div class="system-orbit orbit-middle" aria-hidden="true"></div>
+            <div class="system-orbit orbit-inner" aria-hidden="true"></div>
+            <div class="system-sun" aria-hidden="true"><span></span></div>
+            <div class="far-nebula nebula-one" aria-hidden="true"></div>
+            <div class="far-nebula nebula-two" aria-hidden="true"></div>
+
+            <div class="game-planet planet-earth" data-world="about" data-panel="panel-about" data-name="Earth" data-x="320" data-y="300" role="img" aria-label="Earth — About Me">
+              <span class="planet-orbit" aria-hidden="true"></span><span class="planet-surface"></span><span class="planet-caption">EARTH</span>
+            </div>
+            <div class="game-planet planet-education" data-world="education" data-panel="panel-education" data-name="EduNova" data-x="760" data-y="190" role="img" aria-label="EduNova — Education">
+              <span class="planet-orbit" aria-hidden="true"></span><span class="planet-surface"></span><span class="planet-caption">EDUNOVA</span>
+            </div>
+            <div class="game-planet planet-skills" data-world="skills" data-panel="panel-skills" data-name="Skillora" data-x="1240" data-y="350" role="img" aria-label="Skillora — Skills">
+              <span class="planet-orbit" aria-hidden="true"></span><span class="planet-surface"></span><span class="planet-caption">SKILLORA</span>
+            </div>
+            <div class="game-planet planet-projects" data-world="projects" data-panel="panel-projects" data-name="Roboterra" data-x="1490" data-y="820" role="img" aria-label="Roboterra — Projects">
+              <span class="planet-orbit" aria-hidden="true"></span><span class="planet-surface"></span><span class="planet-caption">ROBOTERRA</span>
+            </div>
+            <div class="game-planet planet-achievements" data-world="achievements" data-panel="panel-achievements" data-name="Milestones" data-x="770" data-y="1010" role="img" aria-label="Milestones — Achievements">
+              <span class="planet-orbit" aria-hidden="true"></span><span class="planet-surface"></span><span class="planet-caption">MILESTONES</span>
+            </div>
+
+            <div class="player-ship" id="player-ship" role="img" aria-label="Your spaceship">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><path class="ship-flame" d="M5 24 0 18v12z"/><path class="ship-hull" d="M8 24 30 7l12 17-12 17z"/><circle class="ship-window" cx="29" cy="24" r="4"/></svg>
+              <span class="ship-glow"></span>
+            </div>
+          </div>
+          <div class="game-overlay">
+            <p class="game-status" id="game-status" aria-live="polite">Click the field, then fly with WASD or the arrow keys.</p>
+            <div class="proximity-prompt" id="proximity-prompt" hidden>
+              <span class="proximity-indicator" aria-hidden="true"></span>
+              <span class="proximity-name" id="proximity-name"></span>
+              <button class="button button-primary explore-button" id="explore-button" type="button">Explore planet <span aria-hidden="true">↗</span></button>
+            </div>
+            <span class="game-coordinates" id="game-coordinates">X 0150 / Y 0600</span>
+          </div>
+        </div>
+
+        <div class="game-controls">
+          <div class="keyboard-hint"><span class="keycap">↑</span><span class="keycap">←</span><span class="keycap">↓</span><span class="keycap">→</span><span class="key-hint-copy">or WASD to fly · approach a planet to explore</span></div>
+          <div class="touch-pad" role="group" aria-label="Touch controls">
+            <button type="button" data-direction="up" aria-label="Fly up">↑</button>
+            <button type="button" data-direction="left" aria-label="Fly left">←</button>
+            <button type="button" data-direction="down" aria-label="Fly down">↓</button>
+            <button type="button" data-direction="right" aria-label="Fly right">→</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer game-footer">
+      <a class="footer-brand" href="index.html">AB<span>✦</span></a>
+      <p>A side quest through my learning journey.</p>
+      <div class="footer-links"><a href="index.html">MAIN PORTFOLIO ↗</a><a href="games.html">BACK TO GAME ↑</a></div>
+      <span class="footer-year">© <span id="current-year"></span> AYKHAN BAYRAMOV</span>
+    </footer>
+  </div>
+
+  <dialog class="game-dialog" id="planet-dialog" aria-labelledby="dialog-planet-name">
+    <div class="dialog-shell">
+      <header class="dialog-header"><p class="eyebrow" id="dialog-planet-kicker">PLANET DISCOVERED</p><button class="dialog-close" type="button" aria-label="Close planet information">×</button></header>
+      <div class="dialog-content" id="dialog-content"></div>
+      <footer class="dialog-footer"><span>MISSION LOG UPDATED</span><button class="button button-outline dialog-return" type="button">Return to the stars <span aria-hidden="true">↶</span></button></footer>
+    </div>
+  </dialog>
+
+  <template id="panel-about">
+    <article class="planet-panel-content">
+      <p class="eyebrow">01 / ABOUT ME</p><h2 id="dialog-planet-name">Earth — About Me</h2>
+      <div class="about-panel-layout"><img src="assets/images/aykhan-profile.jpeg" alt="Portrait of Aykhan Bayramov"><div><p>I’m a first-year Electrical and Electronics Engineering student at ADA University in Azerbaijan. I’m interested in technology, engineering, aviation, and programming.</p><p>Outside class, I play classical guitar and explore engineering innovations. I speak English and Turkish.</p><div class="panel-tags"><span>Electrical engineering</span><span>Technology</span><span>Aviation</span><span>Programming</span><span>Classical guitar</span></div></div></div>
+    </article>
+  </template>
+  <template id="panel-education">
+    <article class="planet-panel-content">
+      <p class="eyebrow">02 / EDUCATION</p><h2 id="dialog-planet-name">EduNova — Education</h2>
+      <div class="panel-timeline"><span class="timeline-pulse"></span><div><span class="panel-kicker">CURRENT CHAPTER</span><h3>ADA University</h3><p>First-year student in Electrical and Electronics Engineering. I’m building my academic foundation in engineering and learning where the field can take me.</p><span class="timeline-tag">IN PROGRESS</span></div></div>
+    </article>
+  </template>
+  <template id="panel-skills">
+    <article class="planet-panel-content">
+      <p class="eyebrow">03 / SKILLS</p><h2 id="dialog-planet-name">Skillora — Technical Skills</h2>
+      <p>Tools I’ve worked with and want to keep developing. No invented proficiency scores.</p>
+      <div class="panel-skill-grid"><span>Python<small>Programming</small></span><span>Microsoft Excel<small>Spreadsheets</small></span><span>Microsoft Word<small>Documents</small></span><span>Microsoft PowerPoint<small>Presentations</small></span></div>
+    </article>
+  </template>
+  <template id="panel-projects">
+    <article class="planet-panel-content">
+      <p class="eyebrow">04 / PROJECTS</p><h2 id="dialog-planet-name">Roboterra — Projects</h2>
+      <div class="game-project-list">
+        <article class="game-project"><img src="assets/images/logic-gates-wide.jpeg" alt="Breadboard circuit used in the logic gates group project"><div><span class="panel-kicker">PROJECT 01</span><h3>Logic gates</h3><p>My group and I built AND, OR, NOR, and XOR gates as a hands-on introduction to digital logic.</p></div></article>
+        <article class="game-project no-project-image"><div><span class="panel-kicker">PROJECT 02</span><h3>Hour of Code</h3><p>We helped children aged 7–12 get a simple introduction to what AI is and how to start coding.</p></div></article>
+        <article class="game-project"><img src="assets/images/line-following-robot.jpeg" alt="LEGO robot on its line-following course"><div><span class="panel-kicker">PROJECT 03</span><h3>LEGO line-following robot</h3><p>I programmed LEGO robots to use sensors to detect a line and control their motors along a set path.</p></div></article>
+      </div>
+    </article>
+  </template>
+  <template id="panel-achievements">
+    <article class="planet-panel-content">
+      <p class="eyebrow">05 / ACHIEVEMENTS &amp; ACTIVITIES</p><h2 id="dialog-planet-name">Milestones — Activities</h2>
+      <p>Experiences I’ve taken part in as a first-year student:</p>
+      <ul class="milestone-list"><li><span>01</span><div><strong>EcoHub</strong><p>Member of the university community.</p></div></li><li><span>02</span><div><strong>Volunteering</strong><p>Participated in university volunteering activities, including helping children explore AI and simple coding.</p></div></li><li><span>03</span><div><strong>Academic history competition</strong><p>Took part in an academic history competition.</p></div></li></ul>
+    </article>
+  </template>
+</body>
+</html>
