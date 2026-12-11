@@ -1,25 +1,25 @@
-# Aykhan Bayramov — Personal Portfolio
+# Aykhan Bayramov: Personal Portfolio
 
-This responsive portfolio was created for the SITE 1101 individual project. It introduces Aykhan's background, current studies, skills, projects, and future goals through a space-themed interface.
+This is my personal portfolio for the SITE 1101 course at ADA University. I designed it as a journey through planet-themed sections about me, my education, skills, projects, and future goals.
 
-## Pages and features
+## Live site
 
-### Main portfolio — `index.html`
+[View my portfolio](https://ayxan20000709.github.io/my-portfolio/)
 
-The main page is a single-page portfolio with sections for About Me, Education, Skills, Projects, and Future Goals. Visitors can navigate between the five destinations, earn 100 XP for each first discovery, follow exploration progress, enable optional sound effects, and see a completion screen after exploring all five.
+## What is on the site
 
-### Space exploration game — `games.html`
-
-The separate Games page is a 2D space exploration game. Visitors pilot a spaceship with WASD or arrow keys on desktop, or on-screen controls on touch devices. Approaching each of five planets reveals an Explore button and a panel about About Me, Education, Skills, Projects, or Achievements and Activities. The page tracks explored planets and links back to the main portfolio.
+- A home section with my profile photo and links to the portfolio sections.
+- About, Education, Skills, Projects, and Future Goals sections.
+- Three projects: Logic gates, Hour of Code, and a LEGO line-following robot.
+- Planet exploration with XP, a progress bar, optional sound effects, and a completion screen.
+- A separate `games.html` page with a spaceship game. Use WASD or the arrow keys on a computer, or the on-screen controls on a touch device, to explore planets and open portfolio information panels.
 
 ## Technologies
 
-- HTML5 for page structure and content
-- CSS3 for layout, visual design, animations, and responsive styles
-- Vanilla JavaScript for navigation, portfolio exploration, XP, game controls, and progress
-- Google Fonts for DM Mono, DM Sans, and Space Grotesk
-
-No build step or JavaScript framework is required.
+- HTML
+- CSS
+- JavaScript
+- GitHub Pages
 
 ## Project structure
 
@@ -46,15 +46,18 @@ my-portfolio/
 
 ## Run locally
 
-1. Keep the project files and `assets/images/` folder together.
-2. Open `index.html` in a modern web browser.
-3. Use the **Games** navigation link to open the game, or open `games.html` directly.
+Open `index.html` in a web browser. Select **Games** in the navigation to open the game, or open `games.html` directly. No build step is needed.
 
-The pages use relative links and can also be hosted as a static site.
+## Author
 
-## GitHub
+Aykhan Bayramov  
+First-year Electrical and Electronics Engineering student at ADA University.
 
-- Repository: [Ayxan20000709.github.io](https://github.com/Ayxan20000709/my-portfolio)
-- Expected GitHub Pages address: [https://ayxan20000709.github.io/](https://ayxan20000709.github.io/) — available for this project after its files are deployed and GitHub Pages is configured.
+## What I learned
 
-Keep the image files in `assets/images/` so the portfolio photographs load. Some Hour of Code photos show children; obtain the appropriate permission before publishing those photos publicly.
+Before this project I had never used Git or GitHub. I learned how to start a repository in VS Code, stage files, make commits, push them to GitHub, and publish the site with GitHub Pages. The hardest part was the first commit, because Git did not know my name and email, and it took me a while to understand the error.
+
+I also worked with an AI agent for the first time. It built the design quickly, but sometimes it changed things I liked, so I had to ask it to bring back the earlier version. I learned that I need to check every change it makes and be clear about what I want.
+
+After publishing, I found that the GitHub link on my site pointed to the wrong repository, so I fixed it and made a separate commit. Next time I would commit smaller changes more often and test all the links before submitting.
+
