@@ -54,7 +54,7 @@ The pages use relative links and can also be hosted as a static site.
 
 ## GitHub
 
-- Repository: [Ayxan20000709.github.io](https://github.com/Ayxan20000709/Ayxan20000709.github.io)
+- Repository: [Ayxan20000709.github.io](https://github.com/Ayxan20000709/my-portfolio)
 - Expected GitHub Pages address: [https://ayxan20000709.github.io/](https://ayxan20000709.github.io/) — available for this project after its files are deployed and GitHub Pages is configured.
 
 Keep the image files in `assets/images/` so the portfolio photographs load. Some Hour of Code photos show children; obtain the appropriate permission before publishing those photos publicly.
